@@ -1,0 +1,23 @@
+﻿id_registro,actividad,area,categoria,prioridad,estado,dias_gestion,horas_dedicadas,requiere_seguimiento
+TH001,Solicitud de analista contable,Finanzas,Reclutamiento,Alta,En proceso,8,5.5,Sí
+TH002,Publicar vacante de auxiliar logístico,Logística,Reclutamiento,Media,Finalizada,5,3.0,No
+TH003,Entrevista técnica para desarrollador,Tecnología,Entrevistas,Alta,Pendiente,2,1.5,Sí
+TH004,Revisión de hojas de vida de ventas,Ventas,Selección,  media ,EN PROCESO,6,4.0,No
+TH005,Contratación de ejecutivo comercial,Ventas,Contratación,Alta,Finalizada,12,6.5,No
+TH006,Inducción corporativa nuevos ingresos,Talento Humano,Inducción,Media,Finalizada,3,8.0,No
+TH007,Capacitación en seguridad industrial,Operaciones,Capacitación,Alta,En proceso,9,10.0,Sí
+TH008,Solicitud de practicante de mercadeo,Mercadeo,Reclutamiento,BAJA,pendiente,1,0.5,No
+TH009,Pruebas psicotécnicas candidatos soporte,Tecnología,Selección,Media,En proceso,7,3.5,Sí
+TH010,Entrevista final gerente administrativo,Administración,Entrevistas,Alta,Cancelada,10,2.0,No
+TH011,Afiliación de nuevo colaborador,Talento Humano,Contratación,Media,Finalizada,4,2.5,No
+TH012,Inducción de área de logística,Logística,Inducción,baja , Pendiente ,2,1.0,Sí
+TH013,Capacitación en servicio al cliente,Ventas,Capacitación,Media,Finalizada,15,12.0,No
+TH014,Solicitud de auxiliar contable,Finanzas,Reclutamiento,Media,Pendiente,3,1.5,Sí
+TH015,Verificación de referencias laborales,Operaciones,Selección,Baja,En proceso,5,2.0,No
+TH016,Programación de entrevistas grupales,Mercadeo,Entrevistas,Media,Finalizada,6,3.5,No
+TH017,Elaboración de contrato a término fijo,Administración,Contratación,Alta,En proceso,11,4.5,Sí
+TH018,Inducción virtual para teletrabajo,Tecnología,Inducción,Baja,Cancelada,4,1.5,No
+TH019,Capacitación en herramientas ofimáticas,Administración,Capacitación,Baja,Pendiente,2,2.5,No
+TH020,Solicitud de técnico de mantenimiento,Operaciones,Reclutamiento,Alta,En proceso,14,7.0,Sí
+TH021,Entrevista de salida de un colaborador,Talento Humano,Entrevistas,Baja,Finalizada,3,1.0,Sí
+TH022,Selección de analista de datos,Tecnología,Selección,Alta,En proceso,9,6.0,Sí
